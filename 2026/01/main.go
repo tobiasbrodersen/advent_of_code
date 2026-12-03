@@ -26,12 +26,12 @@ func do(input []int) int {
 }
 
 func main() {
-	input := aoc.ReadInts("input.txt")
+	input := aoc.ReadIntsFromFile("input.txt")
 
 	start := time.Now()
 	result := do(input)
-	elapsed := time.Since(start)
+	end := time.Since(start)
 
 	fmt.Println(result)
-	fmt.Println("runtime:", elapsed)
+	fmt.Println("runtime:", end)
 }

@@ -6,8 +6,8 @@ import (
 	"strings"
 )
 
-// ReadInts reads a file of whitespace-separated integers.
-func ReadInts(path string) []int {
+// ReadIntsFromFile reads a file of whitespace-separated integers.
+func ReadIntsFromFile(path string) []int {
 	data, err := os.ReadFile(path)
 	if err != nil {
 		panic(err)
@@ -22,4 +22,12 @@ func ReadInts(path string) []int {
 		nums = append(nums, n)
 	}
 	return nums
+}
+
+func ReadFile(path string) string {
+	data, err := os.ReadFile(path)
+	if err != nil {
+		panic(err)
+	}
+	return string(data)
 }
